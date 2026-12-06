@@ -39,7 +39,7 @@ A free, non-partisan website about the 2027 French presidential election.
 
 ### [RISE Paris](https://www.rise-paris.org)
 
-<a href="https://www.rise-paris.org"><img src="https://www.rise-paris.org/logo-rise-restart.png" alt="RISE Paris"></a>
+<a href="https://www.rise-paris.org"><img src="https://www.rise-paris.org/logo-rise-restart.png" alt="RISE Paris" height="210"></a>
 
 Pro bono website for RISE, a Paris care centre for victims of sexual violence aged 3 to 25, opening in 2027.
 
